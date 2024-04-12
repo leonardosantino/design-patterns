@@ -7,7 +7,8 @@ import main.patterns.creational.factoryMethod.impl.product.HTMLButton;
 import main.patterns.creational.factoryMethod.product.Product;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 
 class WebDialogTest {
 
