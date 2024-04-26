@@ -1,8 +1,8 @@
-package main.patterns.creational.factoryMethod.product;
+package patterns.creational.factoryMethod.product;
 
-import main.patterns.creational.factoryMethod.impl.enums.Action;
+import patterns.creational.factoryMethod.impl.enums.ActionType;
 
 public interface Product {
 
-    Action Onclick();
+    ActionType Onclick();
 }

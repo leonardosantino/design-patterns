@@ -1,6 +1,6 @@
-package main.patterns.creational.factoryMethod.creator;
+package patterns.creational.factoryMethod.creator;
 
-import main.patterns.creational.factoryMethod.product.Product;
+import patterns.creational.factoryMethod.product.Product;
 
 public abstract class Creator {
 

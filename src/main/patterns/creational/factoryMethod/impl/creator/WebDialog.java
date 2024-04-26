@@ -1,8 +1,8 @@
-package main.patterns.creational.factoryMethod.impl.creator;
+package patterns.creational.factoryMethod.impl.creator;
 
-import main.patterns.creational.factoryMethod.creator.Creator;
-import main.patterns.creational.factoryMethod.impl.product.HTMLButton;
-import main.patterns.creational.factoryMethod.product.Product;
+import patterns.creational.factoryMethod.creator.Creator;
+import patterns.creational.factoryMethod.impl.product.HTMLButton;
+import patterns.creational.factoryMethod.product.Product;
 
 public class WebDialog extends Creator {
 
