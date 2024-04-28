@@ -1,4 +1,4 @@
-package main.patterns.creational.abstractFactory.impl.creator;
+package patterns.creational.abstractFactory.impl.creator;
 
 import patterns.creational.abstractFactory.creator.GUIFactory;
 import patterns.creational.abstractFactory.impl.creator.MacFactory;
