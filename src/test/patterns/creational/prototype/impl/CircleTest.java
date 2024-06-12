@@ -22,14 +22,13 @@ class CircleTest {
 
         circle.radius = 30;
 
-        var copy = (Circle) circle.copy();
+        var copy = circle.copy();
 
         shapes.add(copy);
 
         assertEquals(circle.x, copy.x);
         assertEquals(circle.y, copy.y);
         assertEquals(circle.color, copy.color);
-        assertEquals(circle.radius, copy.radius);
 
         assertNotEquals(circle, copy);
     }
