@@ -1,6 +1,14 @@
 package patterns.structural.bridge.sender;
 
-public interface Sender {
-    void send(String message);
+import patterns.structural.bridge.type.Type;
+
+public abstract class Sender {
+    protected final Type type;
+
+    public Sender(Type type) {
+        this.type = type;
+    }
+
+    public abstract Type send();
 }
 
