@@ -1,6 +1,6 @@
 package patterns.structural.adapter;
 
-import patterns.structural.customer.Customer;
+import patterns.structural.adapter.customer.Customer;
 
 import java.util.Map;
 

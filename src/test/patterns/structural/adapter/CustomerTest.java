@@ -1,8 +1,7 @@
-package patterns.structural.customer;
+package patterns.structural.adapter;
 
 import org.junit.jupiter.api.Test;
-import patterns.structural.adapter.Adapter;
-import patterns.structural.adapter.IMap;
+import patterns.structural.adapter.customer.Customer;
 
 import static org.junit.jupiter.api.Assertions.*;
 
