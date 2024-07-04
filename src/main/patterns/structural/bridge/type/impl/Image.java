@@ -4,14 +4,14 @@ import patterns.structural.bridge.type.Type;
 import patterns.structural.bridge.sender.Sender;
 
 public class Image implements Type {
-    private final String message;
+    private final String url;
 
-    public Image(String message) {
-        this.message = message;
+    public Image(String url) {
+        this.url = url;
     }
 
     @Override
     public String getContent() {
-        return message;
+        return url;
     }
 }

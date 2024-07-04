@@ -5,7 +5,7 @@ import patterns.structural.bridge.type.Type;
 public abstract class Sender {
     protected final Type type;
 
-    public Sender(Type type) {
+    protected Sender(Type type) {
         this.type = type;
     }
 
