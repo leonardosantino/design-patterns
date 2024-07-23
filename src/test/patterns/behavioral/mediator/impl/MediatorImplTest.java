@@ -19,9 +19,7 @@ class MediatorImplTest {
 
         Mediator mediator = new MediatorImpl(paymentService, inventoryService, notificationService);
 
-        Order order = new Order("1", "Laptop", 3);
-
-        var actual = mediator.process(order);
+        var actual = mediator.process(new Order("1", "Laptop", 3));
 
         assertEquals("confirmation", actual);
     }
