@@ -12,7 +12,6 @@ public class Subject {
     public void setState(String state) {
         this.state = state;
         update();
-
     }
 
     public void add(Observer observer) {
