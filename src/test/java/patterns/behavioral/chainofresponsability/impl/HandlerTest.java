@@ -1,6 +1,7 @@
 package patterns.behavioral.chainofresponsability.impl;
 
 import org.junit.jupiter.api.Test;
+import patterns.behavioral.chainofresponsability.impl.data.Obj;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -15,10 +16,10 @@ class HandlerTest {
         inventoryHandler.setNext(discountHandler);
         discountHandler.setNext(paymentHandler);
 
-        var actual = inventoryHandler.handle("obj");
+        var actual = inventoryHandler.handle(new Obj());
 
-        var expected = "Inventory -> Discount -> Payment -> finish";
-
-        assertEquals(expected, actual);
+        assertEquals("10", actual.getInventory());
+        assertEquals("20%", actual.getDiscount());
+        assertEquals("30", actual.getPayment());
     }
 }
